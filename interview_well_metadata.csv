@@ -1,0 +1,97 @@
+nomic_sample_id,well_id,Sample type,Nomic Internal Name
+1,A01,BioIVT pooled plasma,BioIVT pooled plasma
+2,A02,Congestive Heart Failure (CHF),CHF1
+3,A03,Chronic Lymphocytic Leukemia (CLL),CLL4
+4,A04,Healthy,H4
+5,A05,Chronic Lymphocytic Leukemia (CLL),CLL3
+6,A06,Colorectal Cancer (CRC),CRC3
+7,A07,Cirrhosis (CIRR),CIRR6
+8,A08,Congestive Heart Failure (CHF),CHF12
+9,A09,WBA plasma,WBA-no-stim-1
+10,A10,Chronic Lymphocytic Leukemia (CLL),CLL8
+11,A11,Congestive Heart Failure (CHF),CHF6
+12,A12,not applicable,not applicable
+13,B01,Chronic Lymphocytic Leukemia (CLL),CLL1
+14,B02,BioIVT pooled plasma,BioIVT pooled plasma
+15,B03,Type 2 Diabetes (T2D),T2D10
+16,B04,Cirrhosis (CIRR),CIRR5
+17,B05,Congestive Heart Failure (CHF),CHF9
+18,B06,Healthy,H7
+19,B07,Type 2 Diabetes (T2D),T2D2
+20,B08,Colorectal Cancer (CRC),CRC12
+21,B09,Type 2 Diabetes (T2D),T2D12
+22,B10,BioIVT pooled plasma,BioIVT pooled plasma
+23,B11,Healthy,H11
+24,B12,not applicable,not applicable
+25,C01,Type 2 Diabetes (T2D),T2D6
+26,C02,Colorectal Cancer (CRC),CRC5
+27,C03,Chronic Lymphocytic Leukemia (CLL),CLL7
+28,C04,WBA plasma,WBA-PMAi-2
+29,C05,Type 2 Diabetes (T2D),T2D7
+30,C06,Chronic Lymphocytic Leukemia (CLL),CLL6
+31,C07,Healthy,H5
+32,C08,BioIVT pooled plasma,BioIVT pooled plasma
+33,C09,Congestive Heart Failure (CHF),CHF7
+34,C10,Type 2 Diabetes (T2D),T2D4
+35,C11,WBA plasma,WBA-LPS-2
+36,C12,not applicable,not applicable
+37,D01,Cirrhosis (CIRR),CIRR2
+38,D02,Type 2 Diabetes (T2D),T2D3
+39,D03,Cirrhosis (CIRR),CIRR7
+40,D04,Colorectal Cancer (CRC),CRC7
+41,D05,BioIVT pooled plasma,BioIVT pooled plasma
+42,D06,Cirrhosis (CIRR),CIRR11
+43,D07,Type 2 Diabetes (T2D),T2D9
+44,D08,Healthy,H13
+45,D09,BioIVT pooled plasma,BioIVT pooled plasma
+46,D10,WBA plasma,WBA-PMAi-1
+47,D11,BioIVT pooled plasma,BioIVT pooled plasma
+48,D12,not applicable,not applicable
+49,E01,Healthy,H6
+50,E02,Cirrhosis (CIRR),CIRR3
+51,E03,Healthy,H10
+52,E04,Type 2 Diabetes (T2D),T2D1
+53,E05,Cirrhosis (CIRR),CIRR4
+54,E06,Colorectal Cancer (CRC),CRC9
+55,E07,BioIVT pooled plasma,BioIVT pooled plasma
+56,E08,Chronic Lymphocytic Leukemia (CLL),CLL2
+57,E09,WBA plasma,WBA-no-stim-2
+58,E10,Colorectal Cancer (CRC),CRC10
+59,E11,Congestive Heart Failure (CHF),CHF2
+60,E12,not applicable,not applicable
+61,F01,Healthy,H14
+62,F02,Healthy,H2
+63,F03,BioIVT pooled plasma,BioIVT pooled plasma
+64,F04,Colorectal Cancer (CRC),CRC1
+65,F05,Congestive Heart Failure (CHF),CHF5
+66,F06,Healthy,H1
+67,F07,Healthy,H8
+68,F08,Type 2 Diabetes (T2D),T2D5
+69,F09,Colorectal Cancer (CRC),CRC11
+70,F10,Congestive Heart Failure (CHF),CHF11
+71,F11,BioIVT pooled plasma,BioIVT pooled plasma
+72,F12,not applicable,not applicable
+73,G01,Colorectal Cancer (CRC),CRC8
+74,G02,Colorectal Cancer (CRC),CRC2
+75,G03,Cirrhosis (CIRR),CIRR8
+76,G04,BioIVT pooled plasma,BioIVT pooled plasma
+77,G05,Healthy,H9
+78,G06,Chronic Lymphocytic Leukemia (CLL),CLL5
+79,G07,Congestive Heart Failure (CHF),CHF8
+80,G08,Cirrhosis,CIRR9
+81,G09,Healthy,H3
+82,G10,Colorectal Cancer (CRC),CRC4
+83,G11,Congestive Heart Failure (CHF),CHF10
+84,G12,not applicable,not applicable
+85,H01,Congestive Heart Failure (CHF),CHF3
+86,H02,Cirrhosis (CIRR),CIRR10
+87,H03,Healthy,H12
+88,H04,Chronic Lymphocytic Leukemia (CLL),CLL9
+89,H05,Type 2 Diabetes (T2D),T2D8
+90,H06,Congestive Heart Failure (CHF),CHF4
+91,H07,Colorectal Cancer (CRC),CRC6
+92,H08,Type 2 Diabetes (T2D),T2D11
+93,H09,BioIVT pooled plasma,BioIVT pooled plasma
+94,H10,CIRR,CIRR1
+95,H11,WBA plasma,WBA-LPS-1
+96,H12,N/A,not applicable
